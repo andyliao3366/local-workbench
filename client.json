@@ -1,5 +1,5 @@
 {
-  "client_id": "https://andyliao3366.github.io/local-workbench-oauth/client.json",
+  "client_id": "https://andyliao3366.github.io/local-workbench/client.json",
   "client_name": "Local Workbench",
   "redirect_uris": ["http://127.0.0.1:17372/oauth/elevenlabs/callback"],
   "grant_types": ["authorization_code", "refresh_token"],

@@ -1,3 +1,3 @@
-# local-workbench-oauth
+# local-workbench
 
-OAuth client metadata document for a local workbench.
+Client metadata for a personal local workbench.
